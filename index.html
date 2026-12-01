@@ -160,7 +160,7 @@ footer{text-align:center; font-size:13px; color:var(--plum); opacity:.8; margin-
   // ==== להחלפה בקוד / EDIT HERE ====
   // קישור לשאלון (חייב להתחיל ב-https://). השאירו ריק עד שהקישור מוכן.
   var QUIZ_URL = "";
-  // כתובת הטופס של Formspree, למשל: https://formspree.io/f/xxxxxxxx
+  // כתובת ה-Web App של Google Apps Script (מסתיימת ב-/exec).
   var FORM_ENDPOINT = "";
   // =================================
 
@@ -195,12 +195,8 @@ footer{text-align:center; font-size:13px; color:var(--plum); opacity:.8; margin-
     if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){ show('err', 'כתובת המייל לא נראית תקינה. · The email address doesn\u2019t look valid.'); return; }
     if (!FORM_ENDPOINT){ show('err', 'לא ניתן לשמור פרטים כרגע. אפשר לפנות במייל: ' + MAIL + ' · Details can\u2019t be saved right now. You can write to us by email.'); return; }
     var btn = $('send'); btn.disabled = true;
-    fetch(FORM_ENDPOINT, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-      body: JSON.stringify({ email: email, phone: phone, wantsMoreInfo: f.more.checked ? 'yes' : 'no', wantsToJoin: f.join.checked ? 'yes' : 'no' })
-    }).then(function(r){
-      if (!r.ok) throw new Error('bad');
+    var body = new URLSearchParams({ email: email, phone: phone, more: f.more.checked ? 'כן' : '', join: f.join.checked ? 'כן' : '' });
+    fetch(FORM_ENDPOINT, { method: 'POST', mode: 'no-cors', body: body }).then(function(){
       form.reset(); show('ok', 'תודה! הפרטים התקבלו. · Thank you! Your details were received.');
     }).catch(function(){
       show('err', 'לא הצלחנו לשמור את הפרטים. אפשר לפנות במייל: ' + MAIL + ' · We couldn\u2019t save your details. You can write to us by email.');
