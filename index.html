@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>קונטקט מיודע טראומה – ספירה לאחור לפתיחת השאלון</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gaegu:wght@400;700&family=Gveret+Levin&family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cream:#fff5e7; --plum:#712455; --blue:#07498d; --sky:#9bbada;
+  --panel:rgba(255,255,255,.72); --ink:#3a2a35; --line:rgba(113,36,85,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0; font-family:"Rubik",system-ui,sans-serif; color:var(--ink); line-height:1.6;
+  background:
+    radial-gradient(900px 500px at 85% -5%, rgba(155,186,218,.45), transparent 60%),
+    radial-gradient(800px 500px at 0% 35%, rgba(113,36,85,.12), transparent 60%),
+    radial-gradient(900px 600px at 100% 85%, rgba(155,186,218,.35), transparent 60%),
+    var(--cream);
+  min-height:100vh;
+}
+.wrap{max-width:900px; margin:0 auto; padding:14px 18px 80px}
+.lab{display:flex; justify-content:space-between; gap:12px; font-size:13px; color:var(--plum); opacity:.85; direction:ltr; padding:4px 2px 14px}
+.hero{text-align:center; padding:8px 0 8px}
+.badge{display:inline-block; background:var(--plum); color:#fff; border-radius:999px; padding:6px 18px; font-size:15px; margin-bottom:14px}
+.badge small{display:block; font-size:12px; opacity:.85}
+.kicker{font-family:"Gveret Levin","Rubik",sans-serif; color:var(--plum); font-size:34px; margin:6px 0 0}
+.kicker-en{color:var(--plum); font-weight:500; font-size:18px; margin:0 0 6px}
+h1{font-family:"Gveret Levin","Rubik",sans-serif; color:var(--plum); font-size:clamp(44px,9vw,84px); line-height:1.05; margin:6px 0 6px; font-weight:400}
+.title-en{color:var(--plum); font-weight:700; font-size:clamp(18px,3.4vw,28px); margin:0 0 16px; direction:ltr}
+.intro{max-width:680px; margin:0 auto; font-size:17px}
+.intro-en{max-width:680px; margin:6px auto 0; font-size:15px; color:#5b4a56; direction:ltr}
+.panel{background:var(--panel); border-radius:34px; padding:26px 24px; margin:22px 0; box-shadow:0 8px 30px rgba(113,36,85,.08); position:relative}
+.panel h2{font-family:"Gveret Levin","Rubik",sans-serif; color:var(--plum); font-weight:400; font-size:34px; margin:0; text-align:center}
+.panel h2 + .en{color:var(--plum); text-align:center; font-weight:500; margin:0 0 14px; direction:ltr}
+#s-form > h2 + .en{font-size:clamp(11px,2.9vw,14px); text-wrap:balance; overflow-wrap:anywhere}
+.en{direction:ltr; text-align:left}
+.center{text-align:center}
+/* countdown */
+.count{display:grid; grid-template-columns:repeat(4,1fr); gap:12px; margin:18px auto 10px; max-width:640px}
+.unit{background:#fff; border:2px solid var(--line); border-radius:22px; padding:14px 6px 10px; text-align:center}
+.unit b{display:block; font-size:clamp(34px,8vw,58px); color:var(--plum); font-variant-numeric:tabular-nums; line-height:1.1; font-weight:700}
+.unit span{display:block; font-size:15px; color:var(--blue); font-weight:500}
+.unit i{display:block; font-style:normal; font-size:12px; color:#6a7b90; direction:ltr}
+.when{text-align:center; color:var(--blue); font-weight:500; margin:8px 0 0}
+.when-en{text-align:center; color:#5b6f86; font-size:14px; direction:ltr; margin:0}
+.open{display:none; text-align:center}
+.open h3{font-family:"Gveret Levin","Rubik",sans-serif; color:var(--plum); font-weight:400; font-size:38px; margin:8px 0 2px}
+.btn{display:inline-block; background:var(--plum); color:#fff; border:0; border-radius:999px; padding:12px 30px; font-size:18px; font-family:inherit; cursor:pointer; text-decoration:none}
+.btn[aria-disabled="true"]{background:#b9a3b0; cursor:default}
+.btn:hover:not([aria-disabled="true"]){filter:brightness(1.08)}
+/* who */
+.who{list-style:none; padding:0; margin:12px auto 0; max-width:680px}
+.who li{display:flex; gap:12px; align-items:flex-start; margin:14px 0; color:var(--blue)}
+.who li::before{content:"✓"; flex:none; width:30px; height:30px; border:2px solid var(--blue); border-radius:8px; display:grid; place-items:center; font-weight:700; margin-top:2px}
+.who strong{display:block; font-size:19px}
+.who em{display:block; font-style:normal; font-size:15px; color:#3b6a9c; direction:ltr; text-align:left}
+/* form */
+form{max-width:560px; margin:10px auto 0}
+.note{background:rgba(155,186,218,.28); border-radius:16px; padding:10px 14px; margin:0 0 14px; font-size:15px}
+.note .en{font-size:13.5px; color:#4f6178; margin-top:2px}
+label.f{display:block; margin:10px 0}
+label.f span{display:block; font-weight:500; color:var(--plum); font-size:15px}
+label.f span i{font-style:normal; color:#7c6a76; font-weight:400; font-size:13px; direction:ltr; margin-inline-start:6px}
+input[type=text],input[type=email],input[type=tel],input[type=url]{width:100%; padding:12px 14px; border-radius:14px; border:2px solid var(--line); background:#fff; font:inherit; font-size:16px}
+input:focus{outline:3px solid rgba(7,73,141,.25); border-color:var(--blue)}
+.chk{display:flex; gap:10px; align-items:flex-start; margin:10px 0; cursor:pointer}
+.chk input{width:22px; height:22px; margin-top:3px; accent-color:var(--blue)}
+.chk small{display:block; direction:ltr; text-align:left; color:#5b6f86}
+.privacy{font-size:13.5px; color:#5b4a56; margin:10px 0}
+.msg{margin-top:12px; padding:10px 14px; border-radius:14px; display:none}
+.msg.ok{display:block; background:#e4f3e6; color:#1f5a2c}
+.msg.err{display:block; background:#fde7e7; color:#8a1f1f}
+/* about */
+.about p{max-width:720px; margin:10px auto; font-size:17px}
+.about p.en{font-size:15px; color:#4f4350}
+.about h2 + p.en{font-size:16px; color:var(--plum); font-weight:500; text-align:center; max-width:none; margin:0 0 14px}
+.panel h2 + p.en{font-family:"Rubik",system-ui,sans-serif; font-style:normal; font-weight:500; color:var(--plum); text-align:center; letter-spacing:normal}
+.contact{text-align:center; margin-top:10px}
+.contact code{direction:ltr; unicode-bidi:embed; background:#fff; border-radius:10px; padding:4px 10px; color:var(--plum); font-size:16px}
+.flyer{margin:0 auto 22px; max-width:620px; border-radius:30px; overflow:hidden; box-shadow:0 8px 30px rgba(113,36,85,.14)}
+.flyer img{display:block; width:100%; height:auto}
+footer{text-align:center; font-size:13px; color:var(--plum); opacity:.8; margin-top:30px; direction:ltr}
+@media (max-width:560px){ .panel{padding:22px 16px; border-radius:26px} .count{gap:8px} .unit span{font-size:13px} .kicker{font-size:28px} .panel h2{font-size:28px} }
+.hden{font-family:"Gaegu","Rubik",cursive !important; font-weight:700 !important; font-size:26px !important; line-height:1.2; letter-spacing:.2px; color:var(--plum)}
+.badge small{font-family:"Gaegu","Rubik",cursive; font-weight:700; font-size:17px !important; opacity:1}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <section class="panel" id="s-count">
+    <div id="counting">
+      <h2 data-k="count_he">המענה על השאלונים ייפתח בעוד…</h2>
+      <p class="en hden" style="text-align:center;color:var(--plum);font-weight:500;margin:0" data-k="count_en">The questionnaire opens in…</p>
+      <div class="count" role="timer" aria-live="off">
+        <div class="unit"><b id="d">--</b><span>ימים</span><i>days</i></div>
+        <div class="unit"><b id="h">--</b><span>שעות</span><i>hours</i></div>
+        <div class="unit"><b id="m">--</b><span>דקות</span><i>minutes</i></div>
+        <div class="unit"><b id="s">--</b><span>שניות</span><i>seconds</i></div>
+      </div>
+      <p class="when" data-k="when_he">יום שלישי, 15 בדצמבר, בשעה 10:00 (GMT+2)</p>
+      <p class="when-en" data-k="when_en">Tuesday, December 15, at 10:00 AM (GMT+2)</p>
+    </div>
+    <div class="open" id="opened">
+      <h3 data-k="open_he">השאלון פתוח! תודה שבחרת להשתתף</h3>
+      <p class="en hden" style="text-align:center;color:var(--plum);font-weight:500" data-k="open_en">The questionnaire is open. Thank you for taking part.</p>
+      <a class="btn" id="quizbtn" aria-disabled="true" href="#s-count" rel="noopener" target="_blank"><span data-k="btn_he">למעבר לשאלון</span> · <span data-k="btn_en">Go to the questionnaire</span></a>
+      <p class="en" id="quizhint" style="text-align:center;font-size:13px;color:#7c6a76">הקישור יתווסף כאן / The link will be added here</p>
+    </div>
+  </section>
+
+  <header class="hero" id="s-hero">
+    <figure class="flyer"><img src="flyer.jpg" alt="פלאייר המחקר: קונטקט מיודע טראומה. פיתוח מודל. למי מיועד השאלון: מטפלים.ות, מורים.ות וחוקרים.ות בתחומי טראומה ו/או עבודה סומטית, ומתמודדים.ות עם טראומה בין-אישית עם ניסיון בקונטקט. · Research flyer: Trauma-Informed Contact Improvisation, developing a model. Who can participate: therapists, teachers and researchers in trauma and/or somatics, and people coping with interpersonal trauma with Contact Improvisation experience."></figure>
+  </header>
+
+  <section class="panel" id="s-form">
+    <h2 data-k="form_h_he">השאירו פרטים ונחזור אליכם עם הקישור לשאלון</h2>
+    <p class="en hden" data-k="form_h_en">Leave your details and we'll get back to you with the link to the questionnaire</p>
+    <form id="signup" novalidate>
+      <div class="note"><div data-k="form_note_he">אין צורך למלא את כל הפרטים. אפשר להשאיר רק מייל או רק טלפון.</div><div class="en" data-k="form_note_en">You don't have to fill in every field. Just an email or just a phone number is fine.</div><div style="margin-top:10px" data-k="form_appr_he">המחקר נמצא כעת בשלבי אישור אחרונים. הקישור לשאלון יישלח אליכם מיד עם קבלת האישור הסופי. ניתן למלא כאן את המייל או הטלפון אליהם תרצו שנשלח את המידע ברגע שהאפשרות למלא שאלון תיפתח.</div><div class="en" data-k="form_appr_en">The study is currently in its final approval stages. The questionnaire link will be sent to you as soon as final approval is received. You can leave the email or phone number where you'd like us to send the information once the questionnaire opens.</div></div>
+      <label class="f"><span>מייל <i>Email</i></span><input type="email" name="email" autocomplete="email" maxlength="160" dir="ltr"></label>
+      <label class="f"><span>טלפון <i>Phone</i></span><input type="tel" name="phone" autocomplete="tel" maxlength="40" dir="ltr"></label>
+      <label class="chk"><input type="checkbox" name="more"><div>רוצה לשמוע עוד על המחקר<small>I'd like to hear more about the study</small></div></label>
+      <label class="chk"><input type="checkbox" name="join"><div>רוצה להשתתף בשאלון<small>I'd like to take part in the questionnaire</small></div></label>
+      <p class="privacy"><span data-k="priv_he">הפרטים ישמשו רק ליצירת קשר בנוגע למחקר.</span> <span class="en" style="display:inline" data-k="priv_en">Your details will be used only to contact you about the study.</span></p>
+      <div class="center"><button class="btn" type="submit" id="send">שליחה · Send</button></div>
+      <div class="msg" id="msg" role="status"></div>
+    </form>
+  </section>
+
+  <section class="panel about" id="s-about">
+    <h2 data-k="about_h_he">על המחקר</h2>
+    <p class="en hden" style="text-align:center;color:var(--plum);font-weight:500;margin:0 0 6px" data-k="about_h_en">About the study</p>
+    <p data-k="about_he">המחקר נועד לפתח מודל של קונטקט אימפרוביזציה מיודע טראומה עבור נשים המתמודדות עם טראומה בין-אישית. המודל נבנה בשיתוף מומחים ומומחיות, באמצעות שאלון מקוון ושאלוני העמקה: מטפלים.ות, מורים.ות וחוקרים.ות בתחומי הטראומה ו/או העבודה הסומטית, ומתמודדים.ות עם טראומה בין-אישית בעלי.ות ניסיון בקונטקט. בהמשך ייבחן המודל במחקר היתכנות ראשוני. המחקר הוא עבודת תזה במחלקה לפיזיותרפיה באוניברסיטת אריאל, במעבדה Mental Imagery and Human Embodied Potential, בהנחיית ד״ר עמית אברהם ופרופ׳ גרשון טננבאום.</p>
+    <p class="en" data-k="about_en">This study aims to develop a trauma-informed Contact Improvisation model for women coping with interpersonal trauma. The model is built with experts through an online questionnaire and in-depth follow-up questionnaires: therapists, teachers and researchers in trauma and/or somatic work, and people coping with interpersonal trauma who have Contact Improvisation experience. The model will then be tested in a preliminary feasibility study. This is a thesis project in the Department of Physical Therapy at Ariel University, in the Mental Imagery and Human Embodied Potential Lab, supervised by Dr. Amit Abraham and Prof. Gershon Tenenbaum.</p>
+    <p class="contact" style="text-align:center"><br><span data-k="contact_he" style="display:block;text-align:center;font-family:'Gveret Levin','Rubik',sans-serif;font-weight:400;font-size:24px;line-height:1.3;color:var(--plum)">לשאלות ולמידע נוסף:</span><span class="en" style="display:block;text-align:center;font-family:'Gaegu','Rubik',cursive;font-weight:700;font-size:22px;line-height:1.3;color:var(--plum);margin-bottom:6px" data-k="contact_en">For questions and more information:</span><a href="mailto:shany_ga.apelman@msmail.ariel.ac.il" target="_top" dir="ltr" style="font-family:'Gaegu','Rubik',cursive;font-weight:700;font-size:24px;color:var(--plum);text-decoration:underline;text-underline-offset:4px">shany_ga.apelman@msmail.ariel.ac.il</a></p>
+  </section>
+
+  <section class="panel about" id="s-lab">
+    <h2 data-k="lab_h_he">על המעבדה</h2>
+    <p class="en hden" style="text-align:center;color:var(--plum);margin:0 0 6px" data-k="lab_h_en">About the lab</p>
+    <img src="lab.jpg" alt="מעבדת Mental Imagery and Human Embodied Potential" style="display:block;width:100%;height:auto;border-radius:14px;margin:12px 0 16px">
+    <p data-k="lab_he">המעבדה Mental Imagery and Human Embodied Potential הוקמה בשנת 2020 במחלקה לפיזיותרפיה באוניברסיטת אריאל, ומנוהלת על ידי ד״ר עמית אברהם. המעבדה חוקרת היבטים בסיסיים ויישומיים של דימוי מנטלי (Mental Imagery): את המנגנונים שבבסיסו, ואת השפעת אימון בדימוי מנטלי על תפקודים מוטוריים, סנסומוטוריים וקוגניטיביים, בהם סכמת הגוף. המחקרים נערכים באוכלוסיות מגוונות, בהן רקדנים.ות, ספורטאים.ות ואנשים המתמודדים עם מחלת פרקינסון, ומטרתם לתרגם ממצאים מדעיים לתוכניות אימון ושיקום ולקדם מחקר בתחומי הגופניות (Embodiment) והעבודה הסומטית.</p>
+    <p class="en" data-k="lab_en">The Mental Imagery and Human Embodied Potential Lab was established in 2020 in the Department of Physical Therapy at Ariel University and is led by Dr. Amit Abraham. The lab studies basic and applied aspects of mental imagery: its underlying mechanisms, and the effects of mental imagery training on motor, sensorimotor and cognitive functions, including body schema. Studies are conducted with diverse populations, among them dancers, athletes and people living with Parkinson's disease, with the aim of translating scientific findings into training and rehabilitation protocols and advancing embodiment and somatic research.</p>
+    <p class="contact"><a id="lablink" class="btn" href="https://www.ariel.ac.il/wp/mihepl" target="_blank" rel="noopener">לאתר המעבדה · Lab website</a></p>
+  </section>
+</div>
+
+
+<script>
+(function(){
+  // ---- countdown: Tuesday 15 Dec 2026, 10:00 Israel time (UTC+2) = 08:00 UTC ----
+  var TARGET = Date.UTC(2026, 11, 15, 8, 0, 0);
+
+  // ==== להחלפה בקוד / EDIT HERE ====
+  // קישור לשאלון (חייב להתחיל ב-https://). השאירו ריק עד שהקישור מוכן.
+  var QUIZ_URL = "";
+  // כתובת הטופס של Formspree, למשל: https://formspree.io/f/xxxxxxxx
+  var FORM_ENDPOINT = "";
+  // =================================
+
+  var $ = function(id){ return document.getElementById(id); };
+  var counting = $('counting'), opened = $('opened');
+  function pad(n){ return n < 10 ? '0' + n : '' + n; }
+  function tick(){
+    var left = TARGET - Date.now();
+    if (left <= 0){ counting.style.display = 'none'; opened.style.display = 'block'; return false; }
+    var s = Math.floor(left / 1000);
+    $('d').textContent = Math.floor(s / 86400);
+    $('h').textContent = pad(Math.floor(s % 86400 / 3600));
+    $('m').textContent = pad(Math.floor(s % 3600 / 60));
+    $('s').textContent = pad(s % 60);
+    return true;
+  }
+  if (tick()){ var iv = setInterval(function(){ if (!tick()) clearInterval(iv); }, 1000); }
+
+  var a = $('quizbtn'), hint = $('quizhint');
+  if (QUIZ_URL && /^https:\/\//.test(QUIZ_URL)){ a.href = QUIZ_URL; a.setAttribute('aria-disabled','false'); hint.style.display = 'none'; }
+  a.addEventListener('click', function(e){ if (this.getAttribute('aria-disabled') === 'true') e.preventDefault(); });
+
+  // ---- sign-up form (Formspree) ----
+  var form = $('signup'), msg = $('msg');
+  function show(cls, text){ msg.className = 'msg ' + cls; msg.textContent = text; }
+  var MAIL = 'shany_ga.apelman@msmail.ariel.ac.il';
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var f = form.elements;
+    var email = f.email.value.trim(), phone = f.phone.value.trim();
+    if (!email && !phone){ show('err', 'נא למלא לפחות פרט אחד כדי שנוכל לחזור אליכם. · Please fill in at least one detail so we can get back to you.'); return; }
+    if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){ show('err', 'כתובת המייל לא נראית תקינה. · The email address doesn\u2019t look valid.'); return; }
+    if (!FORM_ENDPOINT){ show('err', 'לא ניתן לשמור פרטים כרגע. אפשר לפנות במייל: ' + MAIL + ' · Details can\u2019t be saved right now. You can write to us by email.'); return; }
+    var btn = $('send'); btn.disabled = true;
+    fetch(FORM_ENDPOINT, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+      body: JSON.stringify({ email: email, phone: phone, wantsMoreInfo: f.more.checked ? 'yes' : 'no', wantsToJoin: f.join.checked ? 'yes' : 'no' })
+    }).then(function(r){
+      if (!r.ok) throw new Error('bad');
+      form.reset(); show('ok', 'תודה! הפרטים התקבלו. · Thank you! Your details were received.');
+    }).catch(function(){
+      show('err', 'לא הצלחנו לשמור את הפרטים. אפשר לפנות במייל: ' + MAIL + ' · We couldn\u2019t save your details. You can write to us by email.');
+    }).then(function(){ btn.disabled = false; });
+  });
+})();
+</script>
+</body>
+</html>
