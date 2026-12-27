@@ -80,6 +80,11 @@ input:focus{outline:3px solid rgba(7,73,141,.25); border-color:var(--blue)}
 .about p.en{font-size:15px; color:#4f4350}
 .about h2 + p.en{font-size:16px; color:var(--plum); font-weight:500; text-align:center; max-width:none; margin:0 0 14px}
 .panel h2 + p.en{font-family:"Rubik",system-ui,sans-serif; font-style:normal; font-weight:500; color:var(--plum); text-align:center; letter-spacing:normal}
+.pair{display:block}
+@media (min-width:900px){
+  .pair{display:grid; grid-template-columns:1fr 1fr; gap:22px; align-items:start; width:min(1120px,94vw); position:relative; left:50%; transform:translateX(-50%)}
+  .pair .panel{margin:22px 0}
+}
 .contact{text-align:center; margin-top:10px}
 .contact code{direction:ltr; unicode-bidi:embed; background:#fff; border-radius:10px; padding:4px 10px; color:var(--plum); font-size:16px}
 .flyer{margin:0 auto 22px; max-width:620px; border-radius:30px; overflow:hidden; box-shadow:0 8px 30px rgba(113,36,85,.14)}
@@ -135,6 +140,7 @@ footer{text-align:center; font-size:13px; color:var(--plum); opacity:.8; margin-
     </form>
   </section>
 
+  <div class="pair">
   <section class="panel about" id="s-about">
     <h2 data-k="about_h_he">על המחקר</h2>
     <p class="en hden" style="text-align:center;color:var(--plum);font-weight:500;margin:0 0 6px" data-k="about_h_en">About the study</p>
@@ -151,6 +157,7 @@ footer{text-align:center; font-size:13px; color:var(--plum); opacity:.8; margin-
     <p class="en" data-k="lab_en">The Mental Imagery and Human Embodied Potential Lab was established in 2020 in the Department of Physical Therapy at Ariel University and is led by Dr. Amit Abraham. The lab studies basic and applied aspects of mental imagery: its underlying mechanisms, and the effects of mental imagery training on motor, sensorimotor and cognitive functions, including body schema. Studies are conducted with diverse populations, among them dancers, athletes and people living with Parkinson's disease, with the aim of translating scientific findings into training and rehabilitation protocols and advancing embodiment and somatic research.</p>
     <p class="contact"><a id="lablink" class="btn" href="https://www.ariel.ac.il/wp/mihepl" target="_blank" rel="noopener">לאתר המעבדה · Lab website</a></p>
   </section>
+  </div>
 </div>
 
 
