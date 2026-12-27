@@ -115,9 +115,19 @@ footer{text-align:center; font-size:13px; color:var(--plum); opacity:.8; margin-
 .actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:14px 0 4px}
 .btn.alt{background:#fff;color:var(--plum);border:2px solid var(--plum)}
 .btn.dis{opacity:.55;cursor:default}
-.agree{display:flex;gap:10px;align-items:flex-start;max-width:700px;margin:14px auto 0;font-size:16px;line-height:1.6;cursor:pointer}
-.agree input{width:22px;height:22px;margin-top:4px;accent-color:var(--plum);flex:none}
 .txt .decl p{font-size:15.5px;line-height:1.65;margin:8px 0}
+.consent-form{margin-top:22px;background:#fff;border:2px solid var(--line);border-radius:18px;padding:14px 18px}
+.consent-form p{font-size:15.5px;line-height:1.65;margin:8px 0}
+.consent-form .ind{margin-inline-start:26px}
+.consent-form table{width:100%;border-collapse:collapse;margin:10px 0}
+.consent-form td,.consent-form th{border:1.5px solid #333;padding:6px 10px;font-weight:400;text-align:start;vertical-align:top}
+.consent-form input[type=text]{width:100%;font:inherit;font-size:16px;border:0;border-bottom:1px dashed #999;background:transparent;padding:4px 2px;outline:none}
+.consent-form input[type=text]:focus{border-bottom-color:var(--plum)}
+.consent-form canvas{display:block;width:100%;height:110px;background:#fcfcfc;border:1px dashed #999;touch-action:none;cursor:crosshair}
+.consent-form .clr{margin-top:4px;font:inherit;font-size:13px;background:none;border:1px solid #999;border-radius:8px;padding:2px 10px;cursor:pointer}
+.cstatus{text-align:center;font-size:15.5px;min-height:1.4em;margin:10px 0 0;color:var(--plum)}
+.cstatus.err{color:#b3261e}
+.btn.busy{opacity:.7;pointer-events:none}
 </style>
 </head>
 <body>
@@ -144,21 +154,7 @@ footer{text-align:center; font-size:13px; color:var(--plum); opacity:.8; margin-
 <p>אשמח לעמוד לרשותך לכל שאלה.</p>
 <p>בברכה,</p>
 <p>שני גאיה אפלמן     נייד: 052-2210639    מייל: <a href="mailto:shany_ga.apelman@msmail.ariel.ac.il" dir="ltr">shany_ga.apelman@msmail.ariel.ac.il</a></p>
-<div class="decl">
-<p>אני החתום מטה:</p>
-<p>א) מצהיר/ה בזה כי אני מעל גיל 18 וכי אני מסכים/ה להשתתף במחקר כמפורט במסמך זה.</p>
-<p>ב) מצהיר/ה בזה כי הוסבר לי על-ידי: שם החוקר/חוקר המשנה המסביר: שני גאיה אפלמן</p>
-<p>(1) כי החוקר הראשי ד"ר עמית אברהם קיבל מוועדת האתיקה לניסויים שאינם קליניים בבני אדם, אישור לביצוע המחקר.</p>
-<p>(2) כי המחקר נערך בנושא: פיתוח מודל קונטקט אימפרוביזציה מיודע טראומה כמסגרת תרגול סומטית לנשים המתמודדות עם טראומה בין-אישית.</p>
-<p>(3) כי אני חופשי/ה לבחור שלא להשתתף במחקר, וכי אני חופשי/ה להפסיק בכל עת השתתפותי במחקר.</p>
-<p>(4) כי מובטח שזהותי האישית תשמר סודית על ידי כל העוסקים והמעורבים במחקר ולא תפורסם בכל פרסום כולל בפרסומים מדעיים. עם זאת, ידוע לי כי במקרים מסוימים, למשל כאשר יש יסוד סביר להניח שנעברה עבירה פלילית או עשויה להתרחש, חלה חובת דיווח עפ"י דין.</p>
-<p>(5) כי במקרה של מילוי שאלון – אני רשאי/ת שלא לענות על כל השאלות שבשאלון או על חלק מהן.</p>
-<p>(6) כי ביכולתי לפנות לצוות המחקר בכל שאלה או עניין שיתעורר בעקבות מילוי השאלון.</p>
-<p>(7) כי במידה ואסמן בשאלון שאני מעוניינת להשתתף בראיון המשך, אני מאשרת לצוות המחקר לפנות אלי באמצעות פרטי הקשר שאספק.</p>
-<p>ג) הנני מצהיר/ה בזה כי נמסר לי מידע מפורט על המחקר ובמיוחד על הפרטים הבאים: המפורטים להלן/המפורטים בדף מידע המצורף לטופס זה: (1) מטרות (2) הנדרש מהמשתתף במסגרת המחקר (3) אי-הנוחות העלולה להיגרם</p>
-<p>ד) הנני מצהיר/ה בזה כי הסכמתי הנ"ל ניתנה מרצוני החופשי וכי הבנתי את כל האמור לעיל.</p>
-<p>ה) הנני מצהיר/ה כי אני כשיר/ה לענות על השאלון, כי איני נמצא/ת במצב סיכון כגון משבר נפשי חריף, סיכון עצמי או מצב שבו ההשתתפות במחקר עלולה לגרום להחמרה במצבי הנפשי.</p>
-</div>
+        <div class="consent-form" data-form="he"></div>
       </div>
       <div class="txt" data-lang="en" dir="ltr" hidden>
 <p>Dear Participant,</p>
@@ -177,24 +173,10 @@ footer{text-align:center; font-size:13px; color:var(--plum); opacity:.8; margin-
 <p>Shany Gaia Apelman</p>
 <p>Mobile: +9725-22210639</p>
 <p>Email: <a href="mailto:shany_ga.apelman@msmail.ariel.ac.il" dir="ltr">shany_ga.apelman@msmail.ariel.ac.il</a></p>
-<div class="decl">
-<p>I, the undersigned:</p>
-<p>a. Hereby declare That I am 18 years of age or older and that I agree to participate in the study as detailed in this document.</p>
-<p>b. Hereby declare that it was explained to me by: Name of the explaining researcher / assistant researcher: Shany Gaia Apelman</p>
-<p>(1) That the principal investigator Dr. Amit Abraham received approval from the Ethics committee for Non-Clinical Experiments Involving Humans to conduct the study.</p>
-<p>(2) That the study is conducted on the topic: Development of a Trauma-Informed Contact Improvisation Model as a Somatic Framework for women coping with interpersonal trauma.</p>
-<p>(3) That I am free to choose not to participate in the study, and that I am free to terminate my participation in the study at any time.</p>
-<p>(4) That my personal identity will be kept confidential by all those involved in the research and will not be disclosed in any publication, including scientific publications. However, I am aware that in certain cases, for example when there is reasonable ground to assume that a criminal offense has been committed or may occur, there is a duty to report according to law.</p>
-<p>(5) That in the case of filling out a questionnaire – I am entitled not to answer all the questions in the questionnaire or some of them.</p>
-<p>(6) That I may contact the research team with any question or concern that arises as a result of completing the questionnaire.</p>
-<p>(7) That if I indicate in the questionnaire that I am interested in participating in a follow-up interview, I authorize the research team to contact me using the contact details I provide.</p>
-<p>c. I hereby declare that detailed information about the study was provided to me and especially on the following details detailed in the information sheet attached to this form: 1. Objectives 2. What is required of the participant within the study 3. The discomfort that may arise</p>
-<p>d. I hereby declare that I have given my consent voluntarily and that I have understood all of the above.</p>
-<p>e. I hereby declare that I am fit to answer the questionnaire, and that I am not in a situation of risk, such as an acute psychological crisis, a risk of self-harm, or a situation in which participation in the study may worsen my mental state.</p>
-</div>
+        <div class="consent-form" data-form="en"></div>
       </div>
-      <label class="agree"><input type="checkbox" id="agree-exp"> <span>קראתי והבנתי את ההסבר ואת הצהרות ההסכמה לעיל, ואני מסכים/ה להשתתף<br><span dir="ltr" style="display:block;text-align:left">I have read and understood the information and declarations above, and I agree to participate</span></span></label>
-      <div class="actions"><a class="btn go dis" data-url="exp" aria-disabled="true" href="#g-exp" rel="noopener">למעבר לשאלון · Continue to the questionnaire</a></div>
+      <p class="cstatus" id="cstatus" role="status" aria-live="polite"></p>
+      <div class="actions"><a class="btn go dis" id="confirm-exp" href="#g-exp" role="button"><span>לאישור ומעבר למילוי השאלון</span> · <span>Confirm and continue to the questionnaire</span></a></div>
     </div>
   </details>
 
@@ -234,26 +216,89 @@ footer{text-align:center; font-size:13px; color:var(--plum); opacity:.8; margin-
     exp: "",   // שאלון למומחים ולמומחיות
     tr:  ""    // שאלון למשתתפות עם טראומה בין-אישית ללא ניסיון בקונטקט
   };
+  // כתובת ה-Apps Script שמקבלת את טופס ההסכמה ושולחת אותו למייל (אותה כתובת של טופס הפרטים)
+  var FORM_ENDPOINT = "https://script.google.com/macros/s/AKfycbwEticmVovUjhOf0wxekmYGqTE-c5KqEcdWuMm5x7gsDuUfSIT9WrVvgegPfqg5TPIv/exec";
   // =================================
-  document.querySelectorAll('.go').forEach(function(a){
-    var u = QUIZ_URL[a.dataset.url];
-    var cb = document.getElementById('agree-' + a.dataset.url);
-    function upd(){ var ok = u && /^https:\/\//.test(u) && (!cb || cb.checked); if (ok){ a.href = u; a.setAttribute('aria-disabled','false'); a.classList.remove('dis'); } else { a.href = '#'; a.setAttribute('aria-disabled','true'); a.classList.add('dis'); } }
-    if (cb) cb.addEventListener('change', upd);
-    upd();
-    a.addEventListener('click', function(e){ if (this.getAttribute('aria-disabled') === 'true') e.preventDefault(); });
+  var T = {"he": {"dir": "rtl", "lead": "אני החתום מטה:", "nameL": "שם פרטי ומשפחה:", "idL": "מס' תעודת זהות:", "a": "א) מצהיר/ה בזה כי אני מעל גיל 18 וכי אני מסכים/ה להשתתף במחקר כמפורט במסמך זה.", "b": "ב) מצהיר/ה בזה כי הוסבר לי על-ידי:", "r": "שם החוקר/חוקר המשנה המסביר: שני גאיה אפלמן", "items": ["(1) כי החוקר הראשי ד\"ר עמית אברהם קיבל מוועדת האתיקה לניסויים שאינם קליניים בבני אדם, אישור לביצוע המחקר.", "(2) כי המחקר נערך בנושא: פיתוח מודל קונטקט אימפרוביזציה מיודע טראומה כמסגרת תרגול סומטית לנשים המתמודדות עם טראומה בין-אישית.", "(3) כי אני חופשי/ה לבחור שלא להשתתף במחקר, וכי אני חופשי/ה להפסיק בכל עת השתתפותי במחקר.", "(4) כי מובטח שזהותי האישית תשמר סודית על ידי כל העוסקים והמעורבים במחקר ולא תפורסם בכל פרסום כולל בפרסומים מדעיים. עם זאת, ידוע לי כי במקרים מסוימים, למשל כאשר יש יסוד סביר להניח שנעברה עבירה פלילית או עשויה להתרחש, חלה חובת דיווח עפ\"י דין.", "(5) כי במקרה של מילוי שאלון – אני רשאי/ת שלא לענות על כל השאלות שבשאלון או על חלק מהן.", "(6) כי ביכולתי לפנות לצוות המחקר בכל שאלה או עניין שיתעורר בעקבות מילוי השאלון.", "(7) כי במידה ואסמן בשאלון שאני מעוניינת להשתתף בראיון המשך, אני מאשרת לצוות המחקר לפנות אלי באמצעות פרטי הקשר שאספק."], "c": "ג) הנני מצהיר/ה בזה כי נמסר לי מידע מפורט על המחקר ובמיוחד על הפרטים הבאים: המפורטים להלן/המפורטים בדף מידע המצורף לטופס זה:", "ci": ["(1) מטרות", "(2) הנדרש מהמשתתף במסגרת המחקר", "(3) אי-הנוחות העלולה להיגרם"], "d": "ד) הנני מצהיר/ה בזה כי הסכמתי הנ\"ל ניתנה מרצוני החופשי וכי הבנתי את כל האמור לעיל.", "e": "ה) הנני מצהיר/ה כי אני כשיר/ה לענות על השאלון, כי איני נמצא/ת במצב סיכון כגון משבר נפשי חריף, סיכון עצמי או מצב שבו ההשתתפות במחקר עלולה לגרום להחמרה במצבי הנפשי.", "tn": "שם המשתתף/ת במחקר", "ts": "חתימת המשתתף/ת במחקר", "td": "תאריך", "clear": "נקה חתימה", "sig": "חתימה"}, "en": {"dir": "ltr", "lead": "I, the undersigned:", "nameL": "First and Last Name:", "idL": "ID Number:", "a": "a. Hereby declare That I am 18 years of age or older and that I agree to participate in the study as detailed in this document.", "b": "b. Hereby declare that it was explained to me by:", "r": "Name of the explaining researcher / assistant researcher: Shany Gaia Apelman", "items": ["(1) That the principal investigator Dr. Amit Abraham received approval from the Ethics committee for Non-Clinical Experiments Involving Humans to conduct the study.", "(2) That the study is conducted on the topic: Development of a Trauma-Informed Contact Improvisation Model as a Somatic Framework for women coping with interpersonal trauma.", "(3) That I am free to choose not to participate in the study, and that I am free to terminate my participation in the study at any time.", "(4) That my personal identity will be kept confidential by all those involved in the research and will not be disclosed in any publication, including scientific publications. However, I am aware that in certain cases, for example when there is reasonable ground to assume that a criminal offense has been committed or may occur, there is a duty to report according to law.", "(5) That in the case of filling out a questionnaire – I am entitled not to answer all the questions in the questionnaire or some of them.", "(6) That I may contact the research team with any question or concern that arises as a result of completing the questionnaire.", "(7) That if I indicate in the questionnaire that I am interested in participating in a follow-up interview, I authorize the research team to contact me using the contact details I provide."], "c": "c. I hereby declare that detailed information about the study was provided to me and especially on the following details detailed in the information sheet attached to this form:", "ci": ["1. Objectives", "2. What is required of the participant within the study", "3. The discomfort that may arise"], "d": "d. I hereby declare that I have given my consent voluntarily and that I have understood all of the above.", "e": "e. I hereby declare that I am fit to answer the questionnaire, and that I am not in a situation of risk, such as an acute psychological crisis, a risk of self-harm, or a situation in which participation in the study may worsen my mental state.", "tn": "Name of study participant", "ts": "Signature", "td": "Date", "clear": "Clear signature", "sig": "Signature"}};
+  function esc(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
+  function today(){ var d=new Date(); return ('0'+d.getDate()).slice(-2)+'/'+('0'+(d.getMonth()+1)).slice(-2)+'/'+d.getFullYear(); }
+  // מרכיב את הטופס. live=true: שדות מילוי; live=false: גרסה סטטית (ל-PDF) עם הערכים
+  function render(l, live, v){
+    var x=T[l], rtl=x.dir==='rtl', al=rtl?'right':'left', st='font-family:Arial,sans-serif;font-size:13px;line-height:1.55;';
+    var box='border:1.5px solid #333;padding:6px 10px;margin:8px 0;';
+    var h='<div dir="'+x.dir+'" style="'+st+'text-align:'+al+'">';
+    h+='<p style="margin:6px 0"><u>'+esc(x.lead)+'</u></p>';
+    function row(label,name,val){ return '<table style="width:100%;border-collapse:collapse;margin:8px 0"><tr><td style="'+box+'width:100%">'+esc(label)+' '+(live?'<input type="text" name="'+name+'" autocomplete="off" maxlength="80">':'<b>'+esc(val)+'</b>')+'</td></tr></table>'; }
+    h+=row(x.nameL,'cname',v&&v.name); h+=row(x.idL,'cid',v&&v.id);
+    h+='<p style="margin:6px 0">'+esc(x.a)+'</p><p style="margin:6px 0">'+esc(x.b)+'</p>';
+    h+='<div style="'+box+'">'+esc(x.r)+'</div>';
+    x.items.forEach(function(i){ h+='<p style="margin:6px 0 6px 0;padding-'+(rtl?'right':'left')+':22px">'+esc(i)+'</p>'; });
+    h+='<p style="margin:6px 0">'+esc(x.c)+'</p>';
+    x.ci.forEach(function(i){ h+='<p style="margin:3px 0;padding-'+(rtl?'right':'left')+':44px">'+esc(i)+'</p>'; });
+    h+='<p style="margin:6px 0">'+esc(x.d)+'</p><p style="margin:6px 0">'+esc(x.e)+'</p>';
+    h+='<table style="width:100%;border-collapse:collapse;margin-top:12px"><tr>'+
+       [x.tn,x.ts,x.td].map(function(c){return '<td style="border:1.5px solid #333;padding:5px 8px;width:33%"><b>'+esc(c)+'</b></td>';}).join('')+'</tr><tr>';
+    if(live){
+      h+='<td style="border:1.5px solid #333;padding:6px 8px"><span class="pname"></span></td>'+
+         '<td style="border:1.5px solid #333;padding:6px 8px"><canvas aria-label="'+esc(x.sig)+'"></canvas><button type="button" class="clr">'+esc(x.clear)+'</button></td>'+
+         '<td style="border:1.5px solid #333;padding:6px 8px">'+today()+'</td>';
+    } else {
+      h+='<td style="border:1.5px solid #333;padding:6px 8px">'+esc(v.name)+'</td>'+
+         '<td style="border:1.5px solid #333;padding:6px 8px"><img src="'+v.sig+'" style="width:200px;height:70px"></td>'+
+         '<td style="border:1.5px solid #333;padding:6px 8px">'+esc(v.date)+'</td>';
+    }
+    return h+'</tr></table></div>';
+  }
+  var forms={};
+  document.querySelectorAll('.consent-form').forEach(function(box){
+    var l=box.dataset.form; box.innerHTML=render(l,true);
+    var cv=box.querySelector('canvas'), ctx, drawn=false, down=false;
+    function size(){ var r=cv.getBoundingClientRect(); if(!r.width) return; var img=drawn?cv.toDataURL():null; cv.width=Math.round(r.width*2); cv.height=Math.round(r.height*2); ctx=cv.getContext('2d'); ctx.scale(2,2); ctx.lineWidth=2; ctx.lineCap='round'; ctx.lineJoin='round'; ctx.strokeStyle='#111'; if(img){var im=new Image(); im.onload=function(){ctx.drawImage(im,0,0,r.width,r.height);}; im.src=img;} }
+    function pos(e){ var r=cv.getBoundingClientRect(); return [e.clientX-r.left,e.clientY-r.top]; }
+    cv.addEventListener('pointerdown',function(e){ if(!ctx) size(); down=true; cv.setPointerCapture(e.pointerId); var p=pos(e); ctx.beginPath(); ctx.moveTo(p[0],p[1]); ctx.lineTo(p[0]+.1,p[1]+.1); ctx.stroke(); drawn=true; e.preventDefault(); });
+    cv.addEventListener('pointermove',function(e){ if(!down) return; var p=pos(e); ctx.lineTo(p[0],p[1]); ctx.stroke(); });
+    ['pointerup','pointercancel'].forEach(function(n){ cv.addEventListener(n,function(){down=false;}); });
+    box.querySelector('.clr').addEventListener('click',function(){ ctx&&ctx.clearRect(0,0,cv.width,cv.height); drawn=false; });
+    var nm=box.querySelector('[name=cname]'), pn=box.querySelector('.pname');
+    nm.addEventListener('input',function(){ pn.textContent=nm.value; });
+    forms[l]={box:box,cv:cv,name:nm,id:box.querySelector('[name=cid]'),has:function(){return drawn;},size:size};
   });
+  function activeLang(){ var p=document.querySelector('#g-exp .txt:not([hidden])'); return p?p.dataset.lang:'he'; }
+  var grp=document.getElementById('g-exp');
+  grp.addEventListener('toggle',function(){ if(grp.open) Object.keys(forms).forEach(function(k){ if(!forms[k].box.closest('[hidden]')) forms[k].size(); }); });
   document.querySelectorAll('.grp').forEach(function(g){
-    var btns = g.querySelectorAll('.lang-btn'), panels = g.querySelectorAll('.txt');
-    btns.forEach(function(b){
-      b.addEventListener('click', function(){
-        btns.forEach(function(x){ x.classList.toggle('on', x === b); });
-        panels.forEach(function(p){ p.hidden = p.dataset.lang !== b.dataset.lang; });
-      });
-    });
+    var btns=g.querySelectorAll('.lang-btn'), panels=g.querySelectorAll('.txt');
+    btns.forEach(function(b){ b.addEventListener('click',function(){
+      btns.forEach(function(x){x.classList.toggle('on',x===b);});
+      panels.forEach(function(p){p.hidden=p.dataset.lang!==b.dataset.lang;});
+      if(forms[b.dataset.lang]) setTimeout(function(){forms[b.dataset.lang].size();},0);
+    });});
   });
-  var no = document.getElementById('no');
-  if (no) no.addEventListener('click', function(){ var g = document.getElementById('g-tr'); g.open = false; g.scrollIntoView({block:'start'}); });
+  var btn=document.getElementById('confirm-exp'), msg=document.getElementById('cstatus'), busy=false;
+  btn.addEventListener('click',function(ev){
+    ev.preventDefault(); if(busy) return;
+    var l=activeLang(), f=forms[l], x=T[l];
+    function bad(m){ msg.className='cstatus err'; msg.textContent=m; }
+    var name=f.name.value.trim(), id=f.id.value.trim();
+    if(!name||!id||!f.has()){ bad(l==='he'?'יש למלא שם, מספר תעודת זהות ולחתום במסגרת החתימה, ואז ללחוץ שוב.':'Please fill in your name and ID number and sign in the signature box, then press again.'); return; }
+    busy=true; btn.classList.add('busy'); msg.className='cstatus'; msg.textContent=l==='he'?'שולח את הטופס…':'Sending the form…';
+    var v={name:name,id:id,date:today(),sig:f.cv.toDataURL('image/png')};
+    var pdf='<html><head><meta charset="utf-8"></head><body style="margin:24px">'+render(l,false,v)+'</body></html>';
+    var body=new URLSearchParams({kind:'consent',lang:l,name:name,idnum:id,date:v.date,html:pdf});
+    fetch(FORM_ENDPOINT,{method:'POST',mode:'no-cors',body:body}).then(function(){
+      var u=QUIZ_URL.exp;
+      if(u && /^https:\/\//.test(u)){ msg.textContent=l==='he'?'הטופס נשלח. מעביר/ה לשאלון…':'The form was sent. Redirecting to the questionnaire…'; location.href=u; }
+      else { msg.textContent=l==='he'?'הטופס נשלח. הקישור לשאלון יתווסף בקרוב.':'The form was sent. The questionnaire link will be added soon.'; busy=false; btn.classList.remove('busy'); }
+    }).catch(function(){ bad(l==='he'?'השליחה נכשלה. נסו שוב או פנו אל shany_ga.apelman@msmail.ariel.ac.il':'Sending failed. Please try again or contact shany_ga.apelman@msmail.ariel.ac.il'); busy=false; btn.classList.remove('busy'); });
+  });
+  // החלק של קבוצת הטראומה (ללא שינוי)
+  document.querySelectorAll('.go[data-url]').forEach(function(a){
+    var u=QUIZ_URL[a.dataset.url];
+    if(u && /^https:\/\//.test(u)){ a.href=u; a.setAttribute('aria-disabled','false'); a.classList.remove('dis'); }
+    a.addEventListener('click',function(e){ if(this.getAttribute('aria-disabled')==='true') e.preventDefault(); });
+  });
+  var no=document.getElementById('no');
+  if(no) no.addEventListener('click',function(){ var g=document.getElementById('g-tr'); g.open=false; g.scrollIntoView({block:'start'}); });
 })();
 </script>
 </body>
