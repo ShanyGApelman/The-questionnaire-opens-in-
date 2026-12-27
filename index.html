@@ -82,7 +82,7 @@ input:focus{outline:3px solid rgba(7,73,141,.25); border-color:var(--blue)}
 .panel h2 + p.en{font-family:"Rubik",system-ui,sans-serif; font-style:normal; font-weight:500; color:var(--plum); text-align:center; letter-spacing:normal}
 .pair{display:block}
 @media (min-width:900px){
-  .pair{display:grid; grid-template-columns:1fr 1fr; gap:22px; align-items:start; width:min(1120px,94vw); position:relative; left:50%; transform:translateX(-50%)}
+  .pair{display:grid; grid-template-columns:1fr 1fr; gap:22px; align-items:start; width:min(1120px,94vw); margin-inline:calc((100% - min(1120px,94vw)) / 2) 0}
   .pair .panel{margin:22px 0}
 }
 .contact{text-align:center; margin-top:10px}
