@@ -96,8 +96,25 @@ footer{text-align:center; font-size:13px; color:var(--plum); opacity:.8; margin-
 </style>
 <style>
 .back{display:inline-block;margin:6px 0 0;color:var(--plum);font-size:15px;text-decoration:none}
-.consent{max-width:680px;margin:18px auto 0;background:#fff;border:2px solid var(--line);border-radius:18px;padding:14px 16px}
-.btn[disabled]{background:#b9a3b0;cursor:default}
+.grp{background:var(--panel);border-radius:26px;margin:18px 0;box-shadow:0 8px 30px rgba(113,36,85,.08);overflow:hidden}
+.grp>summary{cursor:pointer;list-style:none;padding:20px 24px;display:flex;align-items:center;justify-content:space-between;gap:14px}
+.grp>summary::-webkit-details-marker{display:none}
+.grp>summary::after{content:"+";flex:none;width:34px;height:34px;border-radius:50%;background:var(--plum);color:#fff;display:grid;place-items:center;font-size:24px;line-height:1}
+.grp[open]>summary::after{content:"\2212"}
+.grp .gt{display:block;font-family:"Gveret Levin","Rubik",sans-serif;color:var(--plum);font-size:clamp(20px,4.4vw,27px);line-height:1.25}
+.grp .gt small{display:block;font-family:"Rubik",sans-serif;font-size:15px;font-weight:500;direction:ltr;text-align:left;margin-top:2px}
+.gbody{padding:0 24px 26px}
+.langs{display:flex;gap:8px;justify-content:center;margin:2px 0 14px}
+.lang-btn{border:2px solid var(--plum);background:#fff;color:var(--plum);border-radius:999px;padding:6px 20px;font:inherit;font-size:16px;cursor:pointer}
+.lang-btn.on{background:var(--plum);color:#fff}
+.txt{max-width:700px;margin:0 auto}
+.txt p{margin:10px 0;font-size:16.5px;line-height:1.75}
+.txt[dir=ltr]{text-align:left}
+.txt a{color:var(--plum)}
+.decl{background:#fff;border:2px solid var(--line);border-radius:18px;padding:6px 16px;margin:18px 0 10px}
+.actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:14px 0 4px}
+.btn.alt{background:#fff;color:var(--plum);border:2px solid var(--plum)}
+.btn.dis{opacity:.55;cursor:default}
 </style>
 </head>
 <body>
@@ -105,35 +122,101 @@ footer{text-align:center; font-size:13px; color:var(--plum); opacity:.8; margin-
   <a class="back" href="./">← חזרה · Back</a>
   <h1 class="hden" dir="ltr" style="text-align:center;margin:10px 0 6px;font-size:clamp(26px,6.5vw,46px) !important;line-height:1.15;text-wrap:balance">Welcome to Trauma Informed Contact Improvisation questionnaire!</h1>
 
-  <section class="panel about" id="s-info">
-    <h2>הסבר על המחקר</h2>
-    <p class="en hden" style="text-align:center;color:var(--plum);font-weight:500;margin:0 0 6px">Information about the study</p>
-    <p>המחקר נועד לפתח מודל של קונטקט אימפרוביזציה מיודע טראומה עבור נשים המתמודדות עם טראומה בין-אישית. המודל נבנה בשיתוף מומחים ומומחיות, באמצעות שאלון מקוון ושאלוני העמקה: מטפלים.ות, מורים.ות וחוקרים.ות בתחומי הטראומה ו/או העבודה הסומטית, ומתמודדים.ות עם טראומה בין-אישית בעלי.ות ניסיון בקונטקט. בהמשך ייבחן המודל במחקר היתכנות ראשוני. המחקר הוא עבודת תזה במחלקה לפיזיותרפיה באוניברסיטת אריאל, במעבדה Mental Imagery and Human Embodied Potential, בהנחיית ד״ר עמית אברהם ופרופ׳ גרשון טננבאום.</p>
-    <p class="en">This study aims to develop a trauma-informed Contact Improvisation model for women coping with interpersonal trauma. The model is built with experts through an online questionnaire and in-depth follow-up questionnaires: therapists, teachers and researchers in trauma and/or somatic work, and people coping with interpersonal trauma who have Contact Improvisation experience. The model will then be tested in a preliminary feasibility study. This is a thesis project in the Department of Physical Therapy at Ariel University, in the Mental Imagery and Human Embodied Potential Lab, supervised by Dr. Amit Abraham and Prof. Gershon Tenenbaum.</p>
-    <div class="consent">
-      <label class="chk"><input type="checkbox" id="agree"><div>קראתי את ההסבר על המחקר, ואני מצהירה/ה על הסכמתי החופשית להשתתף בו<small>I have read the information about the study and I confirm that I freely agree to participate</small></div></label>
+  <details class="grp" id="g-exp">
+    <summary><span class="gt">למומחים ולמומחיות בתחום<small>For experts in the field</small></span></summary>
+    <div class="gbody">
+      <div class="langs"><button type="button" class="lang-btn on" data-lang="he">עברית</button><button type="button" class="lang-btn" data-lang="en">English</button></div>
+      <div class="txt" data-lang="he" dir="rtl">
+<p>שלום רב,</p>
+<p>שמי שני גאיה אפלמן, תלמידת מסלול השלמה לתזה במחלקה לפיזיותרפיה באוניברסיטת אריאל</p>
+<p>במסגרת התזה שאני מבצעת במעבדה לדימויים מנטליים ופוטנציאל אנושי, תחת הנחייתם של ד"ר עמית אברהם ופרופ' גרשון טננבאום, אערוך מחקר אשר מטרתו פיתוח מודל קונטקט אימפרוביזציה מיודע טראומה, התאמתו לנשים המתמודדות עם טראומה בין-אישית (interpersonal trauma), והערכת מידת הרצון שלהן להשתתף בתרגול מהסוג הזה.</p>
+<p>טראומה בין-אישית מתייחסת לאירוע או שרשרת אירועים אשר מתרחשים בקונטקסט של מערכות יחסים אנושיות. חוויות מסוג זה נחרטות עמוקות במערכת הפסיכו-ביולוגית, פוגעות באופן משמעותי ביכולתן של המתמודדים עם טראומה לייצר מערכות יחסים בטוחות ובריאות ולתפקד בסביבה חברתית. בנוסף, פגיעה זו מעלה את הסיכון להתפתחות קשיים בוויסות הרגשי ובתפקוד היומיומי.</p>
+<p>קונטקט אימפרוביזציה (קונטקט) הינה שיטת תנועה הממוקדת במודעות גוף, ובאלתור תנועה משותף הכולל מגע, הישענות וחלוקת משקל הדדית בין המשתתפים.  פיתוח מודל מבוסס מחקר מדעי של "קונטקט מיודע טראומה" ישמש לטובת מחקרי המשך יישומיים בתחום.</p>
+<p>שאלון זה מיועד למורים לקונטקט עם ניסיון של מעל 3 שנות הוראה, מטפלים בעלי רישיון ורקע של 5 שנים בטיפול בטראומה, חוקרים באקדמיה בתחומי עבודה סומטית ו/או וטראומה, מתמודדים עם טראומה הקשורה למערכות יחסים (טראומה בין-אישית) בעלי ניסיון של לפחות 10 שעות תרגול בקונטקט. בשאלון זה תתבקש/י לענות על שאלות הנוגעות לתחומי ההתמחות ו/או הניסיון שלך. משך מילוי השאלון הינו כ-40 דקות. לאחר המענה תוזמן/י לראיון הרחבה.</p>
+<p>את/ה יכול/ה להפסיק את השתתפותך בכל שלב ו/או לבחור שלא לענות על כל השאלות ללא כל השלכות משום סוג.</p>
+<p>ההשתתפות במחקר פתוחה למשתתפים מגיל 18 ומעלה, לאחר חתימה על טופס הסכמה מדעת, בהתנדבות מלאה וללא כל תמורה. במידה ותסכים/י לקיים ראיון לאחר מענה על השאלון, תתבקש/י לספק את פרטייך על מנת שצוות המחקר ייצור עמך קשר לטובת הנושא. אחרת, השאלון יהיה אנונימי ולא יהיה ניתן לדעת את זהותך, למעט פרטים דמוגרפיים שתספק.י. כל פרטיך המזהים יישארו חסויים ויהיו ידועים אך ורק לעורכי המחקר בשלב איסוף ועיבוד הנתונים.</p>
+<p>המחקר אינו כרוך בסיכון כלשהו למשתתפים. אי נוחות עלולה להיגרם במידה והינך בעלת ניסיון שלילי בתחום התרגול הסומטי, ועל כן את עשויה לחוש קושי רגשי בעת שיתוף חוויות אלו.</p>
+<p>המחקר קיבל את אישורי האתיקה הרלוונטיים מהאוניברסיטה ובמסגרתו אנו מקפידים על הנהלים והכללים האתיים המקובלים באקדמיה.</p>
+<p>בשמי ובשם צוות החוקרים, ברצוני להודות לך על נכונותך להקדיש מזמנך להשתתף במחקר ולתרום להצלחתו.</p>
+<p>אשמח לעמוד לרשותך לכל שאלה.</p>
+<p>בברכה,</p>
+<p>שני גאיה אפלמן     נייד: 052-2210639    מייל: <a href="mailto:shany_ga.apelman@msmail.ariel.ac.il" dir="ltr">shany_ga.apelman@msmail.ariel.ac.il</a></p>
+      </div>
+      <div class="txt" data-lang="en" dir="ltr" hidden>
+<p>Dear Participant,</p>
+<p>My name is Shany Gaia Apelman, a master's completion track student in the Department of Physical Therapy at Ariel University</p>
+<p>As part of my thesis which I am conducting in the Mental Imagery and Human Embodied Potential Lab, under the supervision of Dr. Amit Abraham and Prof. Gershon Tenenbaum, I will conduct a study aimed at developing a trauma-informed Contact Improvisation model, adapting it for women coping with interpersonal trauma, and assessing the degree of willingness of women coping with interpersonal-trauma to participate in this type of practice.</p>
+<p>Interpersonal Trauma (IPT) Refers to a single traumatic event or a chronic series of events occurring within the context of human relationships. These experiences are often deeply embedded in an individual’s psycho-biological system, significantly impacting their capacity to form secure, healthy attachments and navigate social dynamics. Interpersonal trauma can lead to profound disruptions in emotional regulation and daily functional capacity.</p>
+<p>Contact Improvisation (CI) is a movement method focused on body awareness and shared movement improvisation that includes touch, leaning, and mutual weight sharing among participants.</p>
+<p>The development of a scientifically grounded model of "trauma-informed Contact Improvisation" will serve subsequent applied research in the field. This questionnaire is intended for CI teachers (at least 3 years of teaching experience), licensed therapists (at least 5 years of experience in trauma treatment), academic researchers in somatic practice and/or trauma, and individuals coping with interpersonal trauma who have at least 10 hours of experience practicing CI. In this questionnaire, you will be asked to answer questions related to your areas of expertise and/or experience. Completing the questionnaire takes approximately 40 minutes. After you respond, you will be invited to a follow-up interview.</p>
+<p>You may stop your participation at any point and/or choose not to answer any of the questions, without any consequences of any kind.</p>
+<p>Participation in the study is open to individuals aged 18 and older, takes place after signing an informed consent form, is on a fully voluntary basis and without any compensation. If you agree to take part in an in-depth interview, you will be asked to provide your contact details so that the research team can reach you and discuss your responses to the questionnaire. If you choose not to, your responses will remain anonymous, other than the demographic information you provide. All your identifying details will remain confidential and will be known solely to the researchers during the data collection and processing stage.</p>
+<p>The study does not involve any risk to participants. Discomfort may arise if you have a negative experience in the field of somatic practice, and therefore you may experience emotional difficulty while sharing these experiences.</p>
+<p>The study has received the relevant ethical approvals from the university, and within its framework, we strictly adhere to the ethical procedures and rules accepted in academia.</p>
+<p>On my own behalf and on behalf of the research team, I would like to thank you for your willingness to dedicate your time to participate in the study and contribute to its success.</p>
+<p>Please feel free to contact me with any questions.</p>
+<p>Sincerely,</p>
+<p>Shany Gaia Apelman</p>
+<p>Mobile: +9725-22210639</p>
+<p>Email: <a href="mailto:shany_ga.apelman@msmail.ariel.ac.il" dir="ltr">shany_ga.apelman@msmail.ariel.ac.il</a></p>
+      </div>
+      <div class="actions"><a class="btn go dis" data-url="exp" aria-disabled="true" href="#g-exp" rel="noopener">למעבר לשאלון · Continue to the questionnaire</a></div>
     </div>
-    <p class="contact" style="text-align:center;margin-top:18px"><a class="btn" id="go" aria-disabled="true" href="#s-info" rel="noopener">המשך לשאלון · Continue to the questionnaire</a></p>
-    <p class="contact" style="text-align:center"><span class="en" style="display:block;text-align:center;font-size:15px;color:var(--plum)">לשאלות ולמידע נוסף · For questions and more information</span><a href="mailto:shany_ga.apelman@msmail.ariel.ac.il" dir="ltr" style="font-family:'Gaegu','Rubik',cursive;font-weight:700;font-size:22px;color:var(--plum);text-decoration:underline;text-underline-offset:4px">shany_ga.apelman@msmail.ariel.ac.il</a></p>
-  </section>
+  </details>
+
+  <details class="grp" id="g-tr">
+    <summary><span class="gt">למשתתפות עם טראומה בין-אישית, ללא ניסיון בקונטקט<small>For women with interpersonal trauma, without Contact Improvisation experience</small></span></summary>
+    <div class="gbody">
+      <div class="langs"><button type="button" class="lang-btn on" data-lang="he">עברית</button></div>
+      <div class="txt" data-lang="he" dir="rtl">
+<p>שלום רב,</p>
+<p>שמי שני גאיה אפלמן, תלמידת מסלול השלמה לתזה במחלקה לפיזיותרפיה באוניברסיטת אריאל. במסגרת התזה שאני מבצעת במעבדה לדימויים מנטליים ופוטנציאל אנושי, תחת הנחייתם של ד"ר עמית אברהם ופרופ' גרשון טננבאום, אערוך מחקר אשר מטרתו פיתוח מודל של קונטקט אימפרוביזציה מיודע טראומה, התאמתו לנשים המתמודדות עם טראומה בין-אישית (interpersonal trauma), ולהעריך את מידת הרצון שלהן להשתתף בתרגול מהסוג הזה.</p>
+<p>קונטקט אימפרוביזציה (קונטקט) הינה שיטת תנועה הממוקדת במודעות גוף, ובאלתור תנועה משותף הכולל מגע, הישענות וחלוקת משקל הדדית בין המשתתפים.</p>
+<p>פיתוח מודל מבוסס מדע של קונטקט מיודע טראומה ישמש לטובת מחקרי המשך יישומיים בתחום אשר יבדקו יעילות של תרגול סומטי בשיטת קונטקט אימפרוביזציה על מתמודדות טראומה בין-אישית. חלק חשוב מפיתוח המודל הוא בדיקת היתכנות (רצון, עניין, יכולת) של תרגול מסוג זה עבור נשים המתמודדות עם טראומה בין-אישית. לשם כך, אנו מבקשים ממך לענות על שאלון מקוון.ידוע לנו כי אין לך ניסיון קודם בתרגול קונטקט ועל כן השאלות לא מתייחסות לניסיונך בקונטקט כי אם לדעותייך ומחשבותייך על נושא זה. משך מילוי השאלון הינו כ-10-15 דקות.</p>
+<p>ההשתתפות במחקר פתוחה למשתתפות מעל גיל 18, לאחר חתימה על הסכמה מדעת, בהתנדבות מלאה וללא כל תמורה. את יכולה להפסיק את השתתפותך בכל עת וללא כל השלכות משום סוג. את רשאית שלא לענות על כל השאלות בשאלון או על חלק מהן. כל פרטייך המזהים יישארו חסויים ויהיו ידועים אך ורק לעורכי המחקר בשלב איסוף ועיבוד הנתונים.</p>
+<p>המחקר אינו כרוך בסיכון כלשהו למשתתפים. אי נוחות עלולה להיגרם במידה והינך בעלת חוויה שלילית בתחום תרגול תנועה ומודעות גוף, או בשאלות הנוגעות לקבלת מגע יומיומי ו/או טיפולי, ועל כן את עשויה לחוש קושי רגשי בעת שיתוף חוויות אלו.</p>
+<p>המחקר קיבל את אישורי האתיקה הרלוונטיים מהאוניברסיטה ובמסגרתו אנו מקפידים על הנהלים והכללים האתיים המקובלים באקדמיה.</p>
+        <div class="decl">
+<p>במעבר למילוי השאלון אני מצהירה:</p>
+<p>א. כי אני מסכימה להשתתף במחקר המפורט במסמך זה מרצוני החופשי.</p>
+<p>ב. כי קיבלתי מידע מפורט על המחקר, מטרותיו, הנדרש מן המשתתפים, ואי הנוחות העלולה להיגרם.</p>
+<p>ג. כי אני כשירה לענות על השאלון ואינני נמצאת במצב סיכון כגון משבר נפשי חריף, סיכון עצמי או מצב שבו ההשתתפות במחקר עלולה לגרום להחמרה במצבי הנפשי.</p>
+<p>ד. כי ידוע לי שביכולתי לפנות לצוות המחקר בכל שאלה או עניין שהתעורר בעקבות מילוי השאלון.</p>
+        </div>
+        <div class="actions"><a class="btn go dis" data-url="tr" aria-disabled="true" href="#g-tr" rel="noopener">כן: אני מסכימה- למעבר לשאלון</a><button type="button" class="btn alt" id="no">לא: איני מסכימה להשתתף</button></div>
+<p>בשמי ובשם צוות החוקרים, ברצוני להודות לך על נכונותך להקדיש מזמנך להשתתף במחקר ולתרום להצלחתו.</p>
+<p>אשמח לעמוד לרשותך לכל שאלה.</p>
+<p>בברכה,</p>
+<p>שני גאיה אפלמן    נייד: 052-2210639     מייל: <a href="mailto:shany_ga.apelman@msmail.ariel.ac.il" dir="ltr">shany_ga.apelman@msmail.ariel.ac.il</a></p>
+      </div>
+    </div>
+  </details>
 </div>
 <script>
 (function(){
   // ==== להחלפה בקוד / EDIT HERE ====
-  // קישור לשאלון (חייב להתחיל ב-https://)
-  var QUIZ_URL = "";
+  // קישורי השאלונים (חייבים להתחיל ב-https://). השאירו ריק עד שהקישור מוכן.
+  var QUIZ_URL = {
+    exp: "",   // שאלון למומחים ולמומחיות
+    tr:  ""    // שאלון למשתתפות עם טראומה בין-אישית ללא ניסיון בקונטקט
+  };
   // =================================
-  var cb = document.getElementById('agree'), go = document.getElementById('go');
-  function update(){
-    var ok = cb.checked && /^https:\/\//.test(QUIZ_URL);
-    go.setAttribute('aria-disabled', ok ? 'false' : 'true');
-    go.href = ok ? QUIZ_URL : '#s-info';
-    go.style.opacity = ok ? '1' : '.55';
-    go.style.cursor = ok ? 'pointer' : 'default';
-  }
-  cb.addEventListener('change', update);
-  go.addEventListener('click', function(e){ if (this.getAttribute('aria-disabled') === 'true') e.preventDefault(); });
-  update();
+  document.querySelectorAll('.go').forEach(function(a){
+    var u = QUIZ_URL[a.dataset.url];
+    if (u && /^https:\/\//.test(u)){ a.href = u; a.setAttribute('aria-disabled','false'); a.classList.remove('dis'); }
+    a.addEventListener('click', function(e){ if (this.getAttribute('aria-disabled') === 'true') e.preventDefault(); });
+  });
+  document.querySelectorAll('.grp').forEach(function(g){
+    var btns = g.querySelectorAll('.lang-btn'), panels = g.querySelectorAll('.txt');
+    btns.forEach(function(b){
+      b.addEventListener('click', function(){
+        btns.forEach(function(x){ x.classList.toggle('on', x === b); });
+        panels.forEach(function(p){ p.hidden = p.dataset.lang !== b.dataset.lang; });
+      });
+    });
+  });
+  var no = document.getElementById('no');
+  if (no) no.addEventListener('click', function(){ var g = document.getElementById('g-tr'); g.open = false; g.scrollIntoView({block:'start'}); });
 })();
 </script>
 </body>
