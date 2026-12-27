@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trauma Informed Contact Improvisation – Information, consent &amp; questionnaire</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gaegu:wght@400;700&family=Gveret+Levin&family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cream:#fff5e7; --plum:#712455; --blue:#07498d; --sky:#9bbada;
+  --panel:rgba(255,255,255,.72); --ink:#3a2a35; --line:rgba(113,36,85,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0; font-family:"Rubik",system-ui,sans-serif; color:var(--ink); line-height:1.6;
+  background:
+    radial-gradient(900px 500px at 85% -5%, rgba(155,186,218,.45), transparent 60%),
+    radial-gradient(800px 500px at 0% 35%, rgba(113,36,85,.12), transparent 60%),
+    radial-gradient(900px 600px at 100% 85%, rgba(155,186,218,.35), transparent 60%),
+    var(--cream);
+  min-height:100vh;
+}
+.wrap{max-width:900px; margin:0 auto; padding:14px 18px 80px}
+.lab{display:flex; justify-content:space-between; gap:12px; font-size:13px; color:var(--plum); opacity:.85; direction:ltr; padding:4px 2px 14px}
+.hero{text-align:center; padding:8px 0 8px}
+.badge{display:inline-block; background:var(--plum); color:#fff; border-radius:999px; padding:6px 18px; font-size:15px; margin-bottom:14px}
+.badge small{display:block; font-size:12px; opacity:.85}
+.kicker{font-family:"Gveret Levin","Rubik",sans-serif; color:var(--plum); font-size:34px; margin:6px 0 0}
+.kicker-en{color:var(--plum); font-weight:500; font-size:18px; margin:0 0 6px}
+h1{font-family:"Gveret Levin","Rubik",sans-serif; color:var(--plum); font-size:clamp(44px,9vw,84px); line-height:1.05; margin:6px 0 6px; font-weight:400}
+.title-en{color:var(--plum); font-weight:700; font-size:clamp(18px,3.4vw,28px); margin:0 0 16px; direction:ltr}
+.intro{max-width:680px; margin:0 auto; font-size:17px}
+.intro-en{max-width:680px; margin:6px auto 0; font-size:15px; color:#5b4a56; direction:ltr}
+.panel{background:var(--panel); border-radius:34px; padding:26px 24px; margin:22px 0; box-shadow:0 8px 30px rgba(113,36,85,.08); position:relative}
+.panel h2{font-family:"Gveret Levin","Rubik",sans-serif; color:var(--plum); font-weight:400; font-size:34px; margin:0; text-align:center}
+.panel h2 + .en{color:var(--plum); text-align:center; font-weight:500; margin:0 0 14px; direction:ltr}
+#s-form > h2 + .en{font-size:clamp(11px,2.9vw,14px); text-wrap:balance; overflow-wrap:anywhere}
+.en{direction:ltr; text-align:left}
+.center{text-align:center}
+/* countdown */
+.count{display:grid; grid-template-columns:repeat(4,1fr); gap:12px; margin:18px auto 10px; max-width:640px}
+.unit{background:#fff; border:2px solid var(--line); border-radius:22px; padding:14px 6px 10px; text-align:center}
+.unit b{display:block; font-size:clamp(34px,8vw,58px); color:var(--plum); font-variant-numeric:tabular-nums; line-height:1.1; font-weight:700}
+.unit span{display:block; font-size:15px; color:var(--blue); font-weight:500}
+.unit i{display:block; font-style:normal; font-size:12px; color:#6a7b90; direction:ltr}
+.when{text-align:center; color:var(--blue); font-weight:500; margin:8px 0 0}
+.when-en{text-align:center; color:#5b6f86; font-size:14px; direction:ltr; margin:0}
+.open{display:none; text-align:center}
+.open h3{font-family:"Gveret Levin","Rubik",sans-serif; color:var(--plum); font-weight:400; font-size:38px; margin:8px 0 2px}
+.btn{display:inline-block; background:var(--plum); color:#fff; border:0; border-radius:999px; padding:12px 30px; font-size:18px; font-family:inherit; cursor:pointer; text-decoration:none}
+.btn[aria-disabled="true"]{background:#b9a3b0; cursor:default}
+.btn:hover:not([aria-disabled="true"]){filter:brightness(1.08)}
+/* who */
+.who{list-style:none; padding:0; margin:12px auto 0; max-width:680px}
+.who li{display:flex; gap:12px; align-items:flex-start; margin:14px 0; color:var(--blue)}
+.who li::before{content:"✓"; flex:none; width:30px; height:30px; border:2px solid var(--blue); border-radius:8px; display:grid; place-items:center; font-weight:700; margin-top:2px}
+.who strong{display:block; font-size:19px}
+.who em{display:block; font-style:normal; font-size:15px; color:#3b6a9c; direction:ltr; text-align:left}
+/* form */
+form{max-width:560px; margin:10px auto 0}
+.note{background:rgba(155,186,218,.28); border-radius:16px; padding:10px 14px; margin:0 0 14px; font-size:15px}
+.note .en{font-size:13.5px; color:#4f6178; margin-top:2px}
+label.f{display:block; margin:10px 0}
+label.f span{display:block; font-weight:500; color:var(--plum); font-size:15px}
+label.f span i{font-style:normal; color:#7c6a76; font-weight:400; font-size:13px; direction:ltr; margin-inline-start:6px}
+input[type=text],input[type=email],input[type=tel],input[type=url]{width:100%; padding:12px 14px; border-radius:14px; border:2px solid var(--line); background:#fff; font:inherit; font-size:16px}
+input:focus{outline:3px solid rgba(7,73,141,.25); border-color:var(--blue)}
+.chk{display:flex; gap:10px; align-items:flex-start; margin:10px 0; cursor:pointer}
+.chk input{width:22px; height:22px; margin-top:3px; accent-color:var(--blue)}
+.chk small{display:block; direction:ltr; text-align:left; color:#5b6f86}
+.privacy{font-size:13.5px; color:#5b4a56; margin:10px 0}
+.msg{margin-top:12px; padding:10px 14px; border-radius:14px; display:none}
+.msg.ok{display:block; background:#e4f3e6; color:#1f5a2c}
+.msg.err{display:block; background:#fde7e7; color:#8a1f1f}
+/* about */
+.about p{max-width:720px; margin:10px auto; font-size:17px}
+.about p.en{font-size:15px; color:#4f4350}
+.about h2 + p.en{font-size:16px; color:var(--plum); font-weight:500; text-align:center; max-width:none; margin:0 0 14px}
+.panel h2 + p.en{font-family:"Rubik",system-ui,sans-serif; font-style:normal; font-weight:500; color:var(--plum); text-align:center; letter-spacing:normal}
+.pair{display:block}
+@media (min-width:900px){
+  .pair{display:grid; grid-template-columns:1fr 1fr; gap:22px; align-items:start; width:min(1120px,94vw); margin-inline:calc((100% - min(1120px,94vw)) / 2) 0}
+  .pair .panel{margin:22px 0}
+}
+.contact{text-align:center; margin-top:10px}
+.contact code{direction:ltr; unicode-bidi:embed; background:#fff; border-radius:10px; padding:4px 10px; color:var(--plum); font-size:16px}
+.flyer{margin:0 auto 22px; max-width:620px; border-radius:30px; overflow:hidden; box-shadow:0 8px 30px rgba(113,36,85,.14)}
+.flyer img{display:block; width:100%; height:auto}
+footer{text-align:center; font-size:13px; color:var(--plum); opacity:.8; margin-top:30px; direction:ltr}
+@media (max-width:560px){ .panel{padding:22px 16px; border-radius:26px} .count{gap:8px} .unit span{font-size:13px} .kicker{font-size:28px} .panel h2{font-size:28px} }
+.hden{font-family:"Gaegu","Rubik",cursive !important; font-weight:700 !important; font-size:26px !important; line-height:1.2; letter-spacing:.2px; color:var(--plum)}
+.badge small{font-family:"Gaegu","Rubik",cursive; font-weight:700; font-size:17px !important; opacity:1}
+</style>
+<style>
+.back{display:inline-block;margin:6px 0 0;color:var(--plum);font-size:15px;text-decoration:none}
+.consent{max-width:680px;margin:18px auto 0;background:#fff;border:2px solid var(--line);border-radius:18px;padding:14px 16px}
+.btn[disabled]{background:#b9a3b0;cursor:default}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="./">← חזרה · Back</a>
+  <h1 class="hden" dir="ltr" style="text-align:center;margin:10px 0 6px;font-size:clamp(26px,6.5vw,46px) !important;line-height:1.15;text-wrap:balance">Welcome to Trauma Informed Contact Improvisation questionnaire!</h1>
+
+  <section class="panel about" id="s-info">
+    <h2>הסבר על המחקר</h2>
+    <p class="en hden" style="text-align:center;color:var(--plum);font-weight:500;margin:0 0 6px">Information about the study</p>
+    <p>המחקר נועד לפתח מודל של קונטקט אימפרוביזציה מיודע טראומה עבור נשים המתמודדות עם טראומה בין-אישית. המודל נבנה בשיתוף מומחים ומומחיות, באמצעות שאלון מקוון ושאלוני העמקה: מטפלים.ות, מורים.ות וחוקרים.ות בתחומי הטראומה ו/או העבודה הסומטית, ומתמודדים.ות עם טראומה בין-אישית בעלי.ות ניסיון בקונטקט. בהמשך ייבחן המודל במחקר היתכנות ראשוני. המחקר הוא עבודת תזה במחלקה לפיזיותרפיה באוניברסיטת אריאל, במעבדה Mental Imagery and Human Embodied Potential, בהנחיית ד״ר עמית אברהם ופרופ׳ גרשון טננבאום.</p>
+    <p class="en">This study aims to develop a trauma-informed Contact Improvisation model for women coping with interpersonal trauma. The model is built with experts through an online questionnaire and in-depth follow-up questionnaires: therapists, teachers and researchers in trauma and/or somatic work, and people coping with interpersonal trauma who have Contact Improvisation experience. The model will then be tested in a preliminary feasibility study. This is a thesis project in the Department of Physical Therapy at Ariel University, in the Mental Imagery and Human Embodied Potential Lab, supervised by Dr. Amit Abraham and Prof. Gershon Tenenbaum.</p>
+    <div class="consent">
+      <label class="chk"><input type="checkbox" id="agree"><div>קראתי את ההסבר על המחקר, ואני מצהירה/ה על הסכמתי החופשית להשתתף בו<small>I have read the information about the study and I confirm that I freely agree to participate</small></div></label>
+    </div>
+    <p class="contact" style="text-align:center;margin-top:18px"><a class="btn" id="go" aria-disabled="true" href="#s-info" rel="noopener">המשך לשאלון · Continue to the questionnaire</a></p>
+    <p class="contact" style="text-align:center"><span class="en" style="display:block;text-align:center;font-size:15px;color:var(--plum)">לשאלות ולמידע נוסף · For questions and more information</span><a href="mailto:shany_ga.apelman@msmail.ariel.ac.il" dir="ltr" style="font-family:'Gaegu','Rubik',cursive;font-weight:700;font-size:22px;color:var(--plum);text-decoration:underline;text-underline-offset:4px">shany_ga.apelman@msmail.ariel.ac.il</a></p>
+  </section>
+</div>
+<script>
+(function(){
+  // ==== להחלפה בקוד / EDIT HERE ====
+  // קישור לשאלון (חייב להתחיל ב-https://)
+  var QUIZ_URL = "";
+  // =================================
+  var cb = document.getElementById('agree'), go = document.getElementById('go');
+  function update(){
+    var ok = cb.checked && /^https:\/\//.test(QUIZ_URL);
+    go.setAttribute('aria-disabled', ok ? 'false' : 'true');
+    go.href = ok ? QUIZ_URL : '#s-info';
+    go.style.opacity = ok ? '1' : '.55';
+    go.style.cursor = ok ? 'pointer' : 'default';
+  }
+  cb.addEventListener('change', update);
+  go.addEventListener('click', function(e){ if (this.getAttribute('aria-disabled') === 'true') e.preventDefault(); });
+  update();
+})();
+</script>
+</body>
+</html>

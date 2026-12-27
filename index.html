@@ -116,8 +116,7 @@ footer{text-align:center; font-size:13px; color:var(--plum); opacity:.8; margin-
     <div class="open" id="opened">
       <p style="max-width:680px;margin:12px auto 0;font-size:17px;text-align:center" data-k="open_note_he">כדי להשתתף בשאלון יש לקרוא תחילה את ההסבר המפורט על המחקר ולהצהיר על הסכמתכם החופשית להשתתף בו. לאחר מכן תוכלו לענות על השאלון.</p>
       <p style="max-width:680px;margin:6px auto 18px;font-size:15px;color:#5b4a56;direction:ltr;text-align:center" data-k="open_note_en">To take part, please first read the detailed explanation of the study and confirm that you freely agree to participate. You can then answer the questionnaire.</p>
-      <a class="btn" id="quizbtn" aria-disabled="true" href="#s-count" rel="noopener" target="_blank"><span data-k="btn_he">להסבר, טופס הסכמה ושאלון</span> · <span data-k="btn_en">Information, consent &amp; questionnaire</span></a>
-      <p class="en" id="quizhint" style="text-align:center;font-size:13px;color:#7c6a76">הקישור יתווסף כאן / The link will be added here</p>
+      <a class="btn" id="quizbtn" href="info.html"><span data-k="btn_he">להסבר, טופס הסכמה ושאלון</span> · <span data-k="btn_en">Information, consent &amp; questionnaire</span></a>
     </div>
   </section>
 
@@ -167,8 +166,6 @@ footer{text-align:center; font-size:13px; color:var(--plum); opacity:.8; margin-
   var TARGET = Date.UTC(2026, 11, 15, 8, 0, 0);
 
   // ==== להחלפה בקוד / EDIT HERE ====
-  // קישור לשאלון (חייב להתחיל ב-https://). השאירו ריק עד שהקישור מוכן.
-  var QUIZ_URL = "";
   // כתובת ה-Web App של Google Apps Script (מסתיימת ב-/exec).
   var FORM_ENDPOINT = "https://script.google.com/macros/s/AKfycbwEticmVovUjhOf0wxekmYGqTE-c5KqEcdWuMm5x7gsDuUfSIT9WrVvgegPfqg5TPIv/exec";
   // =================================
@@ -188,9 +185,6 @@ footer{text-align:center; font-size:13px; color:var(--plum); opacity:.8; margin-
   }
   if (tick()){ var iv = setInterval(function(){ if (!tick()) clearInterval(iv); }, 1000); }
 
-  var a = $('quizbtn'), hint = $('quizhint');
-  if (QUIZ_URL && /^https:\/\//.test(QUIZ_URL)){ a.href = QUIZ_URL; a.setAttribute('aria-disabled','false'); hint.style.display = 'none'; }
-  a.addEventListener('click', function(e){ if (this.getAttribute('aria-disabled') === 'true') e.preventDefault(); });
 
   // ---- sign-up form (Formspree) ----
   var form = $('signup'), msg = $('msg');
