@@ -115,6 +115,9 @@ footer{text-align:center; font-size:13px; color:var(--plum); opacity:.8; margin-
 .actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:14px 0 4px}
 .btn.alt{background:#fff;color:var(--plum);border:2px solid var(--plum)}
 .btn.dis{opacity:.55;cursor:default}
+.agree{display:flex;gap:10px;align-items:flex-start;max-width:700px;margin:14px auto 0;font-size:16px;line-height:1.6;cursor:pointer}
+.agree input{width:22px;height:22px;margin-top:4px;accent-color:var(--plum);flex:none}
+.txt .decl p{font-size:15.5px;line-height:1.65;margin:8px 0}
 </style>
 </head>
 <body>
@@ -141,6 +144,21 @@ footer{text-align:center; font-size:13px; color:var(--plum); opacity:.8; margin-
 <p>אשמח לעמוד לרשותך לכל שאלה.</p>
 <p>בברכה,</p>
 <p>שני גאיה אפלמן     נייד: 052-2210639    מייל: <a href="mailto:shany_ga.apelman@msmail.ariel.ac.il" dir="ltr">shany_ga.apelman@msmail.ariel.ac.il</a></p>
+<div class="decl">
+<p>אני החתום מטה:</p>
+<p>א) מצהיר/ה בזה כי אני מעל גיל 18 וכי אני מסכים/ה להשתתף במחקר כמפורט במסמך זה.</p>
+<p>ב) מצהיר/ה בזה כי הוסבר לי על-ידי: שם החוקר/חוקר המשנה המסביר: שני גאיה אפלמן</p>
+<p>(1) כי החוקר הראשי ד"ר עמית אברהם קיבל מוועדת האתיקה לניסויים שאינם קליניים בבני אדם, אישור לביצוע המחקר.</p>
+<p>(2) כי המחקר נערך בנושא: פיתוח מודל קונטקט אימפרוביזציה מיודע טראומה כמסגרת תרגול סומטית לנשים המתמודדות עם טראומה בין-אישית.</p>
+<p>(3) כי אני חופשי/ה לבחור שלא להשתתף במחקר, וכי אני חופשי/ה להפסיק בכל עת השתתפותי במחקר.</p>
+<p>(4) כי מובטח שזהותי האישית תשמר סודית על ידי כל העוסקים והמעורבים במחקר ולא תפורסם בכל פרסום כולל בפרסומים מדעיים. עם זאת, ידוע לי כי במקרים מסוימים, למשל כאשר יש יסוד סביר להניח שנעברה עבירה פלילית או עשויה להתרחש, חלה חובת דיווח עפ"י דין.</p>
+<p>(5) כי במקרה של מילוי שאלון – אני רשאי/ת שלא לענות על כל השאלות שבשאלון או על חלק מהן.</p>
+<p>(6) כי ביכולתי לפנות לצוות המחקר בכל שאלה או עניין שיתעורר בעקבות מילוי השאלון.</p>
+<p>(7) כי במידה ואסמן בשאלון שאני מעוניינת להשתתף בראיון המשך, אני מאשרת לצוות המחקר לפנות אלי באמצעות פרטי הקשר שאספק.</p>
+<p>ג) הנני מצהיר/ה בזה כי נמסר לי מידע מפורט על המחקר ובמיוחד על הפרטים הבאים: המפורטים להלן/המפורטים בדף מידע המצורף לטופס זה: (1) מטרות (2) הנדרש מהמשתתף במסגרת המחקר (3) אי-הנוחות העלולה להיגרם</p>
+<p>ד) הנני מצהיר/ה בזה כי הסכמתי הנ"ל ניתנה מרצוני החופשי וכי הבנתי את כל האמור לעיל.</p>
+<p>ה) הנני מצהיר/ה כי אני כשיר/ה לענות על השאלון, כי איני נמצא/ת במצב סיכון כגון משבר נפשי חריף, סיכון עצמי או מצב שבו ההשתתפות במחקר עלולה לגרום להחמרה במצבי הנפשי.</p>
+</div>
       </div>
       <div class="txt" data-lang="en" dir="ltr" hidden>
 <p>Dear Participant,</p>
@@ -160,6 +178,7 @@ footer{text-align:center; font-size:13px; color:var(--plum); opacity:.8; margin-
 <p>Mobile: +9725-22210639</p>
 <p>Email: <a href="mailto:shany_ga.apelman@msmail.ariel.ac.il" dir="ltr">shany_ga.apelman@msmail.ariel.ac.il</a></p>
       </div>
+      <label class="agree"><input type="checkbox" id="agree-exp"> <span>קראתי והבנתי את ההסבר ואת הצהרות ההסכמה לעיל, ואני מסכים/ה להשתתף<br><span dir="ltr" style="display:block;text-align:left">I have read and understood the information and declarations above, and I agree to participate</span></span></label>
       <div class="actions"><a class="btn go dis" data-url="exp" aria-disabled="true" href="#g-exp" rel="noopener">למעבר לשאלון · Continue to the questionnaire</a></div>
     </div>
   </details>
@@ -203,7 +222,10 @@ footer{text-align:center; font-size:13px; color:var(--plum); opacity:.8; margin-
   // =================================
   document.querySelectorAll('.go').forEach(function(a){
     var u = QUIZ_URL[a.dataset.url];
-    if (u && /^https:\/\//.test(u)){ a.href = u; a.setAttribute('aria-disabled','false'); a.classList.remove('dis'); }
+    var cb = document.getElementById('agree-' + a.dataset.url);
+    function upd(){ var ok = u && /^https:\/\//.test(u) && (!cb || cb.checked); if (ok){ a.href = u; a.setAttribute('aria-disabled','false'); a.classList.remove('dis'); } else { a.href = '#'; a.setAttribute('aria-disabled','true'); a.classList.add('dis'); } }
+    if (cb) cb.addEventListener('change', upd);
+    upd();
     a.addEventListener('click', function(e){ if (this.getAttribute('aria-disabled') === 'true') e.preventDefault(); });
   });
   document.querySelectorAll('.grp').forEach(function(g){
